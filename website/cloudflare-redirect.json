@@ -1,0 +1,15 @@
+{
+  "description": "Redirect www to the canonical apex, preserving path and query",
+  "action": "redirect",
+  "expression": "http.host eq \"www.horologium.app\"",
+  "enabled": true,
+  "action_parameters": {
+    "from_value": {
+      "status_code": 301,
+      "target_url": {
+        "expression": "concat(\"https://horologium.app\", http.request.uri.path)"
+      },
+      "preserve_query_string": true
+    }
+  }
+}

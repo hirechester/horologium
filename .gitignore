@@ -32,3 +32,9 @@ xcuserdata/
 
 # Personal settings transfer files (the app's default export filename)
 Horologium Settings*.json
+
+# Marketing site dependencies and generated output
+website/node_modules/
+website/dist/
+website/.cloudflare/
+website/.dev.vars

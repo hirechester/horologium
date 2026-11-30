@@ -11,6 +11,8 @@
 
 Click the menu bar to browse your calendar, see the time where your people are, and compare times across locations. Horologium stays in the menu bar, with a compact dropdown and no Dock icon.
 
+Explore the features and interactive time-travel demo at **[horologium.app](https://horologium.app)**. The marketing site lives in [`website/`](website/README.md), alongside the app’s screenshots and artwork.
+
 | Light | Dark |
 | :---: | :---: |
 | <img src="docs/previews/01-calendar-and-world-clocks.png" width="330" alt="Month calendar, time-travel slider, and world clocks in light mode"> | <img src="docs/previews/05-dark-mode.png" width="330" alt="Horologium’s dropdown in dark mode"> |

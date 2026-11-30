@@ -1,0 +1,31 @@
+{
+  "name": "Horologium",
+  "short_name": "Horologium",
+  "description": "A calendar and world clocks, right in your Mac’s menu bar.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "browser",
+  "background_color": "#091422",
+  "theme_color": "#091422",
+  "icons": [
+    {
+      "src": "/icons/android-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/android-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/android-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

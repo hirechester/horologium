@@ -1,0 +1,705 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#091422" />
+    <title>Horologium — A world of time in your Mac’s menu bar</title>
+    <meta
+      name="description"
+      content="A native Mac menu-bar calendar and world clocks. Compare time zones, find 34,000+ cities offline, and make it yours. iOS coming soon."
+    />
+    <link rel="canonical" href="https://horologium.app/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Horologium" />
+    <meta
+      property="og:title"
+      content="Horologium — A small place for a world of time"
+    />
+    <meta
+      property="og:description"
+      content="Your calendar. Your people. All in your Mac’s menu bar. Native macOS, offline by design."
+    />
+    <meta property="og:url" content="https://horologium.app/" />
+    <meta
+      property="og:image"
+      content="https://horologium.app/assets/social-preview.png"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="The Horologium sundial and the words A small place for a world of time on midnight navy."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
+    <link
+      rel="icon"
+      type="image/png"
+      href="/icons/favicon-32.png"
+      sizes="32x32"
+    />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="stylesheet" href="/styles.css" />
+    <script type="module" src="/main.mjs"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="header-inner wrap">
+        <a class="brand" href="/" aria-label="Horologium home"
+          ><img src="/assets/logo.webp" width="42" height="42" alt="" /><span
+            >Horologium</span
+          ></a
+        >
+        <nav class="desktop-nav" aria-label="Main navigation">
+          <a href="#features">Features</a><a href="#time-travel">Time travel</a
+          ><a href="#faq">FAQ</a>
+          <a class="repo-link" href="https://github.com/hirechester/horologium"
+            >GitHub <svg aria-hidden="true"><use href="#icon-github" /></svg
+          ></a>
+        </nav>
+        <details class="mobile-menu">
+          <summary aria-label="Navigation menu">
+            <span></span><span></span><span></span>
+          </summary>
+          <nav aria-label="Mobile navigation">
+            <a href="#features">Features</a
+            ><a href="#time-travel">Time travel</a><a href="#faq">FAQ</a
+            ><a href="https://github.com/hirechester/horologium">GitHub</a>
+          </nav>
+        </details>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero wrap" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="small-star" aria-hidden="true">✦</span> A little closer
+            to everywhere
+          </p>
+          <h1 id="hero-title">A small place for<br />a world of time.</h1>
+          <p class="hero-description">
+            Your calendar. Your people.<br class="mobile-only" />
+            All in your Mac’s menu bar.
+          </p>
+          <div class="platform-actions">
+            <a
+              class="button button-gold"
+              href="https://github.com/hirechester/horologium/releases"
+              ><svg aria-hidden="true"><use href="#icon-apple" /></svg>View
+              macOS releases</a
+            >
+            <button class="button button-outline" type="button" data-ios hidden>
+              <svg aria-hidden="true"><use href="#icon-phone" /></svg>iOS
+              <span class="button-status">Coming soon</span>
+            </button>
+            <noscript
+              ><span class="button button-outline"
+                >iOS · Coming soon</span
+              ></noscript
+            >
+          </div>
+          <p class="requirements">macOS 26+ <span>·</span> Apple silicon</p>
+          <p class="release-note">
+            The signed macOS installer is coming soon. Follow along on GitHub.
+          </p>
+        </div>
+
+        <div class="hero-stage">
+          <svg
+            class="sundial-lines"
+            viewBox="0 0 1100 670"
+            fill="none"
+            aria-hidden="true"
+          >
+            <circle cx="550" cy="372" r="310" />
+            <circle cx="550" cy="372" r="440" />
+            <path
+              d="M550 5v45M550 372 115 64M550 372 990 64M550 372 18 201M550 372 1082 201M550 372 0 367M550 372 1100 367M550 372 30 558M550 372 1070 558M550 372 220 670M550 372 880 670"
+            />
+          </svg>
+          <div class="menu-bar" aria-hidden="true">
+            <div class="menu-left">
+              <svg><use href="#icon-apple" /></svg><strong>Finder</strong
+              ><span>File</span><span>Edit</span><span>View</span>
+            </div>
+            <div class="menu-right">
+              <svg><use href="#icon-calendar" /></svg
+              ><span>Sat Nov 21&nbsp; 10:30</span
+              ><svg><use href="#icon-wifi" /></svg>
+            </div>
+          </div>
+          <div class="stage-main">
+            <div class="stage-note stage-note-left">
+              <span class="note-line"></span>
+              <p>A date at a glance.</p>
+              <span>A little room for your day.</span>
+            </div>
+            <img
+              class="hero-app"
+              src="/assets/app-dark.png"
+              width="704"
+              height="1026"
+              alt="Horologium’s real Mac dropdown: a November calendar, time-travel slider, and world clocks for London, Tokyo, and San Francisco."
+              fetchpriority="high"
+            />
+            <div class="stage-note stage-note-right">
+              <span class="note-line"></span>
+              <p>A world within reach.</p>
+              <span>Keep your people close.</span>
+            </div>
+          </div>
+          <p class="screenshot-caption">
+            The real app. A quiet corner of your Mac.
+          </p>
+        </div>
+        <div class="trust-strip">
+          <span>Native SwiftUI &amp; AppKit</span><span>Works offline</span
+          ><span>No accounts</span><span>Open source</span>
+        </div>
+      </section>
+
+      <section
+        id="features"
+        class="intro-features wrap section-anchor"
+        aria-label="A closer look at Horologium"
+      >
+        <article>
+          <svg class="feature-icon" aria-hidden="true">
+            <use href="#icon-calendar" />
+          </svg>
+          <h2>One click. Your whole month.</h2>
+          <p>
+            Browse the calendar without leaving what you’re doing. Today is
+            always easy to find. Your Dock stays clear.
+          </p>
+        </article>
+        <article>
+          <svg class="feature-icon" aria-hidden="true">
+            <use href="#icon-sliders" />
+          </svg>
+          <h2>Find your shared moment.</h2>
+          <p>
+            Slide through time and see the same instant everywhere. A better
+            time for a call is a little easier to find.
+          </p>
+        </article>
+        <article>
+          <svg class="feature-icon" aria-hidden="true">
+            <use href="#icon-globe" />
+          </svg>
+          <h2>34,000+ cities. All offline.</h2>
+          <p>
+            From your home town to their office. Search without a connection, or
+            choose a time zone yourself.
+          </p>
+        </article>
+      </section>
+
+      <section id="time-travel" class="time-section section-anchor">
+        <div class="wrap">
+          <div class="section-heading">
+            <p class="eyebrow">Different places. The same moment.</p>
+            <h2>Good timing is a<br />little thing that connects us.</h2>
+            <p>
+              London’s afternoon. Tokyo’s tomorrow. Slide through the hours<br
+                class="desktop-only"
+              />
+              and find a moment that works for your people.
+            </p>
+          </div>
+          <div class="time-demo" data-demo hidden>
+            <div class="demo-top">
+              <span class="demo-label"
+                ><svg aria-hidden="true"><use href="#icon-sliders" /></svg>Try
+                time travel</span
+              ><span class="demo-tag">Interactive preview</span>
+            </div>
+            <div class="city-grid">
+              <article class="city-card" data-city>
+                <div class="city-heading">
+                  <span class="city-flag" aria-hidden="true">🇬🇧</span>
+                  <h3>London office</h3>
+                  <span class="zone" data-zone>GMT</span>
+                </div>
+                <time>15:30</time>
+                <p data-date>Sat, Nov 21</p>
+                <span class="city-place">London, United Kingdom</span>
+              </article>
+              <article class="city-card" data-city>
+                <div class="city-heading">
+                  <span class="city-flag" aria-hidden="true">🇯🇵</span>
+                  <h3>Tokyo</h3>
+                  <span class="zone" data-zone>JST</span>
+                </div>
+                <time>00:30</time>
+                <p data-date>Sun, Nov 22</p>
+                <span class="city-place">Tokyo, Japan</span>
+              </article>
+              <article class="city-card" data-city>
+                <div class="city-heading">
+                  <span class="city-flag" aria-hidden="true">🇺🇸</span>
+                  <h3>San Francisco</h3>
+                  <span class="zone" data-zone>PST</span>
+                </div>
+                <time>07:30</time>
+                <p data-date>Sat, Nov 21</p>
+                <span class="city-place">California, United States</span>
+              </article>
+            </div>
+            <div class="slider-panel">
+              <div class="slider-heading">
+                <label for="time-slider">Explore the hours</label
+                ><button type="button" class="now-button" data-now>
+                  Now <svg aria-hidden="true"><use href="#icon-reset" /></svg>
+                </button>
+              </div>
+              <input
+                id="time-slider"
+                type="range"
+                min="-24"
+                max="24"
+                step="1"
+                value="0"
+                aria-describedby="slider-help"
+              />
+              <div class="slider-scale" aria-hidden="true">
+                <span>12 hours earlier</span><span>Now</span
+                ><span>12 hours later</span>
+              </div>
+              <div class="demo-readout">
+                <output
+                  id="preview-description"
+                  for="time-slider"
+                  aria-live="off"
+                  >Live time</output
+                ><time data-reference-time></time>
+              </div>
+              <p id="slider-help" class="demo-help">
+                Your local time above. All three cities share the same instant.
+                Use the slider or arrow keys to move in 30-minute steps.
+              </p>
+            </div>
+          </div>
+          <noscript
+            ><figure class="no-js-preview">
+              <img
+                src="/assets/app-time-travel.png"
+                width="704"
+                height="1026"
+                alt="Time travel in Horologium compares an afternoon in New York with evening in London and the next day in Tokyo."
+                loading="lazy"
+              />
+              <figcaption>
+                Enable JavaScript to try the browser demo. In the Mac app,
+                select a calendar day and slide through its hours.
+              </figcaption>
+            </figure></noscript
+          >
+          <p class="section-footnote">
+            In the app, choose any calendar day and compare in 15-, 30-, or
+            60-minute steps.<br />Your menu-bar clock keeps showing the actual
+            time while you explore.
+          </p>
+        </div>
+      </section>
+
+      <section class="personal-section wrap">
+        <div class="personal-copy">
+          <p class="eyebrow">Time zones, with a personal touch</p>
+          <h2>Not just places.<br />Your people.</h2>
+          <p>
+            “London office.” “Alice.” “Home.” Give your locations names that
+            mean something to you, add an emoji, and drag them into your order.
+          </p>
+          <p>
+            Each clock keeps its local time, date, and difference from your Mac
+            close at hand. Daylight saving and fractional-hour time zones are
+            handled by macOS.
+          </p>
+          <div class="quiet-note">
+            <svg aria-hidden="true"><use href="#icon-globe" /></svg
+            ><span
+              >34,000+ cities offline, with manual time-zone selection for
+              everywhere else.</span
+            >
+          </div>
+        </div>
+        <figure class="location-figure screenshot-surface">
+          <div class="figure-topline">
+            <span class="tiny-mark" aria-hidden="true">✦</span
+            ><span>A place for the people who matter</span>
+          </div>
+          <img
+            src="/assets/app-location.png"
+            width="1040"
+            height="1089"
+            alt="Horologium location settings with city search, a custom label, and a native emoji picker."
+            loading="lazy"
+          />
+          <figcaption>
+            Familiar names. Native emoji. Your own little world.
+          </figcaption>
+        </figure>
+      </section>
+
+      <section id="make-it-yours" class="appearance-section section-anchor">
+        <div class="wrap appearance-layout">
+          <figure class="appearance-figure">
+            <div class="appearance-halo" aria-hidden="true"></div>
+            <img
+              id="appearance-image"
+              src="/assets/app-dark.png"
+              width="704"
+              height="1026"
+              alt="Horologium in dark mode with the system blue accent."
+              loading="lazy"
+            />
+            <figcaption id="appearance-caption">
+              Dark appearance. Right at home after hours.
+            </figcaption>
+          </figure>
+          <div class="appearance-copy">
+            <p class="eyebrow">A natural fit</p>
+            <h2>Made to feel at<br />home on your Mac.</h2>
+            <p>
+              Follow your Mac’s appearance and accent, or choose your own.
+              Familiar native controls. Just the way you like them.
+            </p>
+            <div
+              class="appearance-switch"
+              data-appearance
+              role="group"
+              aria-label="Preview app appearance"
+              hidden
+            >
+              <button type="button" data-look="dark" aria-pressed="true">
+                <svg aria-hidden="true"><use href="#icon-moon" /></svg
+                >Dark</button
+              ><button type="button" data-look="light" aria-pressed="false">
+                <svg aria-hidden="true"><use href="#icon-sun" /></svg
+                >Light</button
+              ><button type="button" data-look="custom" aria-pressed="false">
+                <span class="color-dot" aria-hidden="true"></span>Custom
+              </button>
+            </div>
+            <ul class="detail-list">
+              <li>
+                <strong>Your menu bar, your way.</strong
+                ><span
+                  >Show the week, date, time, seconds, or just a calendar icon.
+                  Choose a 12- or 24-hour clock.</span
+                >
+              </li>
+              <li>
+                <strong>Put things in your order.</strong
+                ><span
+                  >Arrange Calendar, Time travel, and Time zones. Your saved
+                  locations have their own order, too.</span
+                >
+              </li>
+              <li>
+                <strong>Built for your keyboard.</strong
+                ><span
+                  >Move through dates with the arrow keys. Space returns to now.
+                  VoiceOver labels help you find your way.</span
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="essentials-section wrap"
+        aria-label="Offline and portable by design"
+      >
+        <article class="essential">
+          <svg class="feature-icon" aria-hidden="true">
+            <use href="#icon-lock" />
+          </svg>
+          <p class="eyebrow">Quiet by design</p>
+          <h2>Your time stays<br />on your Mac.</h2>
+          <p>
+            Calendar, city search, world clocks, and time travel all work
+            offline. Settings stay local. No accounts, app analytics, or
+            calendar-access permissions to set up.
+          </p>
+        </article>
+        <article class="essential">
+          <svg class="feature-icon" aria-hidden="true">
+            <use href="#icon-transfer" />
+          </svg>
+          <p class="eyebrow">One setup. Another Mac.</p>
+          <h2>Take your little<br />world with you.</h2>
+          <p>
+            Export a readable JSON file and import it on another Mac. Locations,
+            labels, colors, and layout travel together. Start at login is set
+            separately on each Mac.
+          </p>
+          <span class="text-note">Settings → General → Export Settings…</span>
+        </article>
+      </section>
+
+      <section id="faq" class="faq-section wrap section-anchor">
+        <div class="faq-heading">
+          <p class="eyebrow">The little details</p>
+          <h2>Before you <br />make yourself at home.</h2>
+          <p>A few things worth knowing.</p>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>
+              What do I need to run Horologium?<svg aria-hidden="true">
+                <use href="#icon-plus" />
+              </svg>
+            </summary>
+            <p>
+              An Apple silicon Mac running macOS 26 or later. Horologium is
+              built with SwiftUI and AppKit and lives in the menu bar, with no
+              Dock icon.
+            </p>
+          </details>
+          <details>
+            <summary>
+              Where can I download the Mac app?<svg aria-hidden="true">
+                <use href="#icon-plus" />
+              </svg>
+            </summary>
+            <p>
+              The signed and notarized macOS installer is coming soon. Check
+              <a href="https://github.com/hirechester/horologium/releases"
+                >GitHub Releases</a
+              >
+              for availability and the latest download. Developers can
+              <a
+                href="https://github.com/hirechester/horologium#build-and-try-it"
+                >build the app from source</a
+              >
+              with Xcode 26 or later today.
+            </p>
+          </details>
+          <details>
+            <summary>
+              Does it connect to my calendar events?<svg aria-hidden="true">
+                <use href="#icon-plus" />
+              </svg>
+            </summary>
+            <p>
+              The calendar is a date-only month view for browsing dates and
+              comparing times. It doesn’t read or sync your events, and it
+              doesn’t request access to your calendars.
+            </p>
+          </details>
+          <details>
+            <summary>
+              Does anything need an internet connection?<svg aria-hidden="true">
+                <use href="#icon-plus" />
+              </svg>
+            </summary>
+            <p>
+              The Mac app’s calendar, clocks, city and emoji search, time
+              travel, and settings transfer work offline. The website and
+              downloading a release require a connection.
+            </p>
+          </details>
+          <details>
+            <summary>
+              Is an iOS app on the way?<svg aria-hidden="true">
+                <use href="#icon-plus" />
+              </svg>
+            </summary>
+            <p>
+              Horologium for iOS is coming soon. There’s no announced release
+              date yet. An App Store link will appear here when it’s available.
+            </p>
+          </details>
+          <details>
+            <summary>
+              Can I explore the source?<svg aria-hidden="true">
+                <use href="#icon-plus" />
+              </svg>
+            </summary>
+            <p>
+              Yes. The app, this website, development instructions, and
+              changelog live in the
+              <a href="https://github.com/hirechester/horologium"
+                >GitHub repository</a
+              >. Source code and documentation use the MIT License; the
+              Horologium name, logo, and app icon are reserved. Bundled data
+              keeps its own licenses.
+            </p>
+          </details>
+        </div>
+      </section>
+
+      <section class="closing-section wrap">
+        <div class="closing-star" aria-hidden="true">✦</div>
+        <img
+          src="/assets/logo.webp"
+          width="76"
+          height="76"
+          alt=""
+          loading="lazy"
+        />
+        <p class="eyebrow">Small app. A world closer.</p>
+        <h2>Keep your people in time.</h2>
+        <p>A calendar and world clocks, one click away.</p>
+        <div class="platform-actions">
+          <a
+            class="button button-gold"
+            href="https://github.com/hirechester/horologium/releases"
+            ><svg aria-hidden="true"><use href="#icon-apple" /></svg>View
+            macOS releases</a
+          ><button class="button button-outline" type="button" data-ios hidden>
+            <svg aria-hidden="true"><use href="#icon-phone" /></svg>iOS
+            <span class="button-status">Coming soon</span></button
+          ><noscript
+            ><span class="button button-outline"
+              >iOS · Coming soon</span
+            ></noscript
+          >
+        </div>
+        <p class="requirements">
+          macOS 26+ <span>·</span> Apple silicon <span>·</span> Installer coming
+          soon
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer wrap">
+      <a class="brand footer-brand" href="/"
+        ><img src="/assets/logo.webp" width="30" height="30" alt="" /><span
+          >Horologium</span
+        ></a
+      >
+      <p>A little closer to everywhere.</p>
+      <nav aria-label="Footer navigation">
+        <a href="https://github.com/hirechester/horologium">GitHub</a
+        ><a
+          href="https://github.com/hirechester/horologium/blob/main/CHANGELOG.md"
+          >Changelog</a
+        ><a href="https://github.com/hirechester/horologium/blob/main/LICENSE"
+          >License</a
+        >
+      </nav>
+      <div class="footer-bottom">
+        <span>© 2026 Ardens. Horologium artwork reserved.</span
+        ><span
+          >City data: <a href="https://www.geonames.org/">GeoNames</a> ·
+          <a href="https://creativecommons.org/licenses/by/4.0/"
+            >CC BY 4.0</a
+          ></span
+        >
+      </div>
+    </footer>
+
+    <dialog
+      id="ios-dialog"
+      aria-labelledby="ios-title"
+      aria-describedby="ios-description"
+    >
+      <form method="dialog">
+        <button
+          class="dialog-close"
+          aria-label="Close coming-soon message"
+          autofocus
+        >
+          <svg aria-hidden="true"><use href="#icon-plus" /></svg>
+        </button>
+      </form>
+      <svg class="dialog-icon" aria-hidden="true">
+        <use href="#icon-phone" />
+      </svg>
+      <p class="eyebrow">A new chapter</p>
+      <h2 id="ios-title">A little world.<br />Coming to iOS.</h2>
+      <p id="ios-description">
+        Horologium for iOS is coming soon. There’s no announced release date
+        yet. An App Store link will appear here when it’s available.
+      </p>
+      <form method="dialog">
+        <button class="button button-gold">Back to Horologium</button>
+      </form>
+    </dialog>
+
+    <svg
+      class="icon-definitions"
+      xmlns="http://www.w3.org/2000/svg"
+      aria-hidden="true"
+    >
+      <defs>
+        <symbol id="icon-calendar" viewBox="0 0 24 24">
+          <rect x="3" y="5" width="18" height="16" rx="3" />
+          <path
+            d="M7 3v4m10-4v4M3 11h18m-13 4h.01M12 15h.01M16 15h.01M8 18h.01M12 18h.01"
+          />
+        </symbol>
+        <symbol id="icon-globe" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="9" />
+          <ellipse cx="12" cy="12" rx="4" ry="9" />
+          <path d="M3 12h18M5 6.5c4 2 10 2 14 0M5 17.5c4-2 10-2 14 0" />
+        </symbol>
+        <symbol id="icon-sliders" viewBox="0 0 24 24">
+          <path d="M3 6h4m4 0h10M3 12h10m4 0h4M3 18h4m4 0h10" />
+          <circle cx="9" cy="6" r="2" />
+          <circle cx="15" cy="12" r="2" />
+          <circle cx="9" cy="18" r="2" />
+        </symbol>
+        <symbol id="icon-download" viewBox="0 0 24 24">
+          <path
+            d="M12 3v12m-4-4 4 4 4-4M5 16v4a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-4"
+          />
+        </symbol>
+        <symbol id="icon-phone" viewBox="0 0 24 24">
+          <rect x="6" y="2" width="12" height="20" rx="3" />
+          <path d="M10 5h4m-3 14h2" />
+        </symbol>
+        <symbol id="icon-lock" viewBox="0 0 24 24">
+          <rect x="4" y="10" width="16" height="11" rx="3" />
+          <path d="M8 10V7a4 4 0 0 1 8 0v3m-4 5v2" />
+        </symbol>
+        <symbol id="icon-transfer" viewBox="0 0 24 24">
+          <rect x="2" y="3" width="13" height="10" rx="2" />
+          <path d="M5 16h6M8 13v3" />
+          <rect x="13" y="11" width="9" height="10" rx="2" />
+          <path d="M16 18h3" />
+        </symbol>
+        <symbol id="icon-plus" viewBox="0 0 24 24">
+          <path d="M5 12h14M12 5v14" />
+        </symbol>
+        <symbol id="icon-reset" viewBox="0 0 24 24">
+          <path d="M3 11a9 9 0 1 1 3 7M3 5v6h6" />
+        </symbol>
+        <symbol id="icon-sun" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="4" />
+          <path
+            d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"
+          />
+        </symbol>
+        <symbol id="icon-moon" viewBox="0 0 24 24">
+          <path d="M20.8 13.5A9 9 0 0 1 10.5 3.2a9 9 0 1 0 10.3 10.3Z" />
+        </symbol>
+        <symbol id="icon-wifi" viewBox="0 0 24 24">
+          <path
+            d="M3 8a15 15 0 0 1 18 0M6 12a10 10 0 0 1 12 0m-9 4a5 5 0 0 1 6 0m-3 4h.01"
+          />
+        </symbol>
+        <symbol id="icon-apple" viewBox="0 0 24 24">
+          <path
+            fill="currentColor"
+            stroke="none"
+            d="M16.5 2c.2 1.4-.4 2.7-1.2 3.6-.9.9-2 1.5-3.4 1.4-.2-1.3.4-2.7 1.3-3.6.8-.8 2.1-1.4 3.3-1.4ZM20 17.1c-.6 1.3-.9 1.8-1.7 3-.9 1.2-2.1 2.6-3.5 2.6-1.2 0-1.5-.8-3.1-.8s-2 .8-3.2.8C7.1 22.7 6 21.4 5.1 20c-2.5-3.6-2.8-8-.9-10.4C5.5 8 7.4 7.7 9 8.2c1 .3 1.8.7 2.7.7.8 0 1.5-.4 2.7-.7 1.5-.4 3.4-.2 4.6 1.3-3.9 2.2-3.3 6.7 1 7.6Z"
+          />
+        </symbol>
+        <symbol id="icon-github" viewBox="0 0 24 24">
+          <path
+            d="M9 19c-4.3 1.3-4.3-2.1-6-2.5M15 22v-3.4a3 3 0 0 0-.8-2.4c2.7-.3 5.5-1.3 5.5-6A4.7 4.7 0 0 0 18.4 7a4.3 4.3 0 0 0-.1-3.2S17.3 3.5 15 5a11.2 11.2 0 0 0-6 0C6.7 3.5 5.7 3.8 5.7 3.8A4.3 4.3 0 0 0 5.6 7a4.7 4.7 0 0 0-1.3 3.2c0 4.7 2.8 5.7 5.5 6A3 3 0 0 0 9 18.6V22"
+          />
+        </symbol>
+      </defs>
+    </svg>
+  </body>
+</html>
