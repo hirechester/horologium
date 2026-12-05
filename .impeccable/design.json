@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-05T14:50:00.704640+00:00",
+  "title": "Design System: Horologium marketing site",
+  "extensions": {
+    "shadows": [
+      {
+        "name": "demo",
+        "value": "0 16px 45px #0002",
+        "purpose": "Existing interactive time-demo panel."
+      },
+      {
+        "name": "dialog",
+        "value": "0 25px 100px #0008",
+        "purpose": "Existing iOS coming-soon dialog."
+      }
+    ],
+    "motion": [
+      {
+        "name": "button-transition",
+        "value": "background 0.15s, box-shadow 0.15s, transform 0.15s",
+        "purpose": "Existing button hover; disabled by reduced-motion preference."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "wide-min",
+        "value": "1440px"
+      },
+      {
+        "name": "compact-max",
+        "value": "1000px"
+      },
+      {
+        "name": "mobile-max",
+        "value": "760px"
+      },
+      {
+        "name": "small-mobile-max",
+        "value": "420px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Gold button",
+      "kind": "button",
+      "refersTo": "button-gold",
+      "description": "Existing primary action.",
+      "html": "<button type=\"button\" class=\"ds-button ds-button-gold\">Horologium</button>",
+      "css": ".ds-button { display: inline-flex;\n  align-items: center;\n  justify-content: center;\n  gap: 10px;\n  min-height: 50px;\n  padding: 12px 22px;\n  border-radius: 9px;\n  font-size: 0.9375rem;\n  line-height: 1.45;\n  font-weight: 600;\n  border: 1px solid transparent;\n  transition:\n    background 0.15s,\n    box-shadow 0.15s,\n    transform 0.15s;\n  white-space: nowrap; }\n.ds-button:hover { transform: translateY(-2px); }\n.ds-button { font-family: var(--font); cursor: pointer; text-decoration: none; box-sizing: border-box; }\n.ds-button:focus-visible { outline: 3px solid var(--gold); outline-offset: 5px; border-radius: 5px; }\n@media (prefers-reduced-motion: reduce) { .ds-button { transition: none; } .ds-button:hover { transform: none; } }\n.ds-button-gold { background: linear-gradient(160deg, #f6dcac, #dfb575);\n  border-color: #f1d09b;\n  color: #142030;\n  box-shadow:\n    0 1px 0 #fff5 inset,\n    0 5px 20px #0002; }\n.ds-button-gold:hover { color: #091422;\n  background: linear-gradient(160deg, #ffe7bc, #e7bf84);\n  box-shadow: 0 0 24px #e8c58b18; }"
+    },
+    {
+      "name": "Outline button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Existing supporting action.",
+      "html": "<button type=\"button\" class=\"ds-button ds-button-outline\">Horologium</button>",
+      "css": ".ds-button { display: inline-flex;\n  align-items: center;\n  justify-content: center;\n  gap: 10px;\n  min-height: 50px;\n  padding: 12px 22px;\n  border-radius: 9px;\n  font-size: 0.9375rem;\n  line-height: 1.45;\n  font-weight: 600;\n  border: 1px solid transparent;\n  transition:\n    background 0.15s,\n    box-shadow 0.15s,\n    transform 0.15s;\n  white-space: nowrap; }\n.ds-button:hover { transform: translateY(-2px); }\n.ds-button { font-family: var(--font); cursor: pointer; text-decoration: none; box-sizing: border-box; }\n.ds-button:focus-visible { outline: 3px solid var(--gold); outline-offset: 5px; border-radius: 5px; }\n@media (prefers-reduced-motion: reduce) { .ds-button { transition: none; } .ds-button:hover { transform: none; } }\n.ds-button-outline { background: transparent;\n  color: #eeeef1;\n  border-color: #718094; }\n.ds-button-outline:hover { color: #fff;\n  border-color: var(--gold);\n  background: #e8c58b08; }"
+    },
+    {
+      "name": "Eyebrow",
+      "kind": "custom",
+      "description": "Existing small gold label.",
+      "html": "<p class=\"ds-eyebrow\">A little closer to everywhere</p>",
+      "css": ".ds-eyebrow { font-size: 0.875rem;\n  font-weight: 550;\n  letter-spacing: 0.045em;\n  color: var(--gold);\n  line-height: 1.5; }\n.ds-eyebrow { font-family: var(--font); margin: 0; }"
+    },
+    {
+      "name": "Demo tag",
+      "kind": "chip",
+      "description": "Existing interactive-preview label; not a general badge API.",
+      "html": "<span class=\"ds-demo-tag\">Interactive preview</span>",
+      "css": ".ds-demo-tag { font-size: 0.75rem;\n  color: #aebcd0;\n  background: #ffffff04;\n  border: 1px solid #a2b5d326;\n  border-radius: 5px;\n  padding: 3px 9px; }\n.ds-demo-tag { font-family: var(--font); }"
+    },
+    {
+      "name": "FAQ disclosure",
+      "kind": "custom",
+      "description": "Existing native disclosure and open-state icon.",
+      "html": "<div class=\"ds-faq\"><details><summary>What do I need to run Horologium?<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12h14M12 5v14\" /></svg></summary><p>An Apple silicon Mac running macOS 26 or later.</p></details></div>",
+      "css": ".ds-faq details { border-bottom: 1px solid var(--line); }\n.ds-faq summary { cursor: pointer;\n  list-style: none;\n  font-size: 0.9375rem;\n  font-weight: 500;\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  gap: 20px;\n  padding-block: 22px;\n  line-height: 1.5; }\n.ds-faq details p { font-size: 0.875rem;\n  color: var(--muted);\n  padding: 0 28px 23px 0;\n  line-height: 1.85; }\n.ds-faq summary svg { width: 17px;\n  height: 17px;\n  color: var(--gold);\n  transition: transform 0.2s; }\n.ds-faq details[open] summary svg { transform: rotate(45deg); }\n.ds-faq { font-family: var(--font); color: var(--text); } .ds-faq svg { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; flex-shrink: 0; } .ds-faq summary::-webkit-details-marker { display: none; } .ds-faq summary:focus-visible { outline: 3px solid var(--gold); outline-offset: 5px; } @media (prefers-reduced-motion: reduce) { .ds-faq svg { transition: none; } }"
+    }
+  ],
+  "narrative": {
+    "overview": "“Midnight blue, a fine gold line, and room to breathe.” This existing description\nfrom `website/src/styles.css` is the visual direction. Preserve the current site:\na dark navy canvas, warm gold accents, large system-font headings, generous space,\nand real Mac app screenshots. This document covers the marketing website only;\nit does not prescribe the native SwiftUI app's appearance.",
+    "keyCharacteristics": [
+      "Dark website, even when a screenshot previews the app's light appearance.",
+      "Gold for calls to action, small labels, fine rules, and interaction emphasis.",
+      "Open feature layouts with imagery; surfaces serve specific content or controls.",
+      "Existing sundial identity, consistent SVG icons, authentic app screenshots.",
+      "Native HTML interactions and useful content without JavaScript."
+    ],
+    "dos": [
+      "Do begin new pages by mapping requested content to the recipes above.",
+      "Do use the existing HTML, CSS, interactions, and real artwork as authority.",
+      "Do preserve gradients, eyebrows, system typography, and other established treatments even when a general-purpose skill prefers another aesthetic.",
+      "Do keep new content factual and product-specific; verify availability before changing release labels, platform promises, or download links.",
+      "Do update this document and the reference when an intentional system extension is part of the brief; otherwise report documentation drift."
+    ],
+    "donts": [
+      "Don't introduce a framework, component package, font service, or CSS reset to build a page from the current patterns.",
+      "Don't add new colors, radii, button variants, decorative effects, or arbitrary spacing when an existing pattern satisfies the requested content.",
+      "Don't treat every homepage section or ornament as required on every page.",
+      "Don't add pricing, social proof, metrics, signups, or claims to fill a template.",
+      "Don't change shared styles as a side effect of adding a page. A deliberate shared-style change needs a stated reason and review of every affected page."
+    ]
+  }
+}

@@ -1,0 +1,92 @@
+/* Documentation layout only. Specimens get their appearance from styles.css. */
+/* The incumbent halo overlaps controls at tablet widths; keep reference controls usable. */
+.design-reference .appearance-halo {
+  pointer-events: none;
+}
+.reference-intro {
+  padding-bottom: 62px;
+}
+.reference-intro .hero-description {
+  max-width: 680px;
+  margin-inline: auto;
+}
+.reference-intro .reference-description {
+  margin-inline: auto;
+}
+.reference-section {
+  padding-block: 62px;
+  border-top: 1px solid var(--line);
+}
+.reference-description {
+  max-width: 680px;
+  margin-top: 22px;
+  color: var(--muted);
+}
+.reference-description a {
+  color: var(--gold);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.reference-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 30px;
+  margin-top: 30px;
+}
+.reference-grid dt {
+  margin-top: 12px;
+  font-weight: 600;
+}
+.reference-grid dd {
+  margin: 4px 0 0;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+.reference-swatch {
+  height: 76px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+}
+.reference-bg { background: var(--bg); }
+.reference-bg-deep { background: var(--bg-deep); }
+.reference-surface { background: var(--surface); }
+.reference-text { background: var(--text); }
+.reference-muted { background: var(--muted); }
+.reference-gold { background: var(--gold); }
+.reference-gold-light { background: var(--gold-light); }
+.reference-line { background: var(--line); }
+.reference-type,
+.reference-icons {
+  display: grid;
+  gap: 30px;
+  margin-top: 30px;
+}
+.reference-type > div > p:last-child {
+  margin-top: 12px;
+  color: var(--muted);
+}
+.reference-icons {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.reference-icons figure {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--gold);
+}
+.reference-icons figcaption {
+  color: var(--muted);
+  font-size: 0.8125rem;
+}
+.reference-section code {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 760px) {
+  .reference-intro { padding-bottom: 38px; }
+  .reference-section { padding-block: 38px; }
+  .reference-grid,
+  .reference-icons { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 420px) {
+  .reference-icons { grid-template-columns: 1fr; }
+}

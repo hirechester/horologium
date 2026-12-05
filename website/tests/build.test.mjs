@@ -7,20 +7,24 @@ import { build, output } from "../scripts/build.mjs";
 test("public build contains only site content with resolvable local assets and anchors", async () => {
   await build();
   const html = await readFile(join(output, "index.html"), "utf8");
+  const reference = await readFile(join(output, "design-system.html"), "utf8");
   const manifest = JSON.parse(
     await readFile(join(output, "site.webmanifest"), "utf8"),
   );
-  const references = new Set(
-    [...html.matchAll(/(?:src|href)="(\/[^"#]*)"/g)].map((match) => match[1]),
-  );
+  const references = new Set();
+  for (const filename of ["index.html", "404.html", "design-system.html"]) {
+    const page = await readFile(join(output, filename), "utf8");
+    for (const match of page.matchAll(/(?:src|href)="(\/[^"#]*)"/g))
+      references.add(match[1]);
+    const ids = [...page.matchAll(/\bid="([^"]+)"/g)].map((match) => match[1]);
+    const uniqueIds = new Set(ids);
+    assert.equal(ids.length, uniqueIds.size, `Duplicate IDs in ${filename}`);
+    for (const match of page.matchAll(/(?:href|xlink:href)="#([^"]+)"/g))
+      assert.ok(uniqueIds.has(match[1]), `Missing anchor ${match[1]} in ${filename}`);
+  }
   for (const icon of manifest.icons) references.add(icon.src);
   for (const reference of references)
     await access(join(output, reference === "/" ? "index.html" : reference));
-  const ids = new Set(
-    [...html.matchAll(/\bid="([^"]+)"/g)].map((match) => match[1]),
-  );
-  for (const match of html.matchAll(/(?:href|xlink:href)="#([^"]+)"/g))
-    assert.ok(ids.has(match[1]), `Missing anchor ${match[1]}`);
   const allFiles = [];
   async function walk(path, prefix = "") {
     for (const entry of await readdir(path, { withFileTypes: true })) {
@@ -32,7 +36,7 @@ test("public build contains only site content with resolvable local assets and a
   await walk(output);
   assert.ok(
     !allFiles.some((name) =>
-      /(?:^|\/)(?:node_modules|scripts|tests|\.git|\.env)|package\.json|cloudflare/.test(
+      /(?:^|\/)(?:node_modules|scripts|tests|\.git|\.env|\.impeccable)|package\.json|cloudflare|(?:AGENTS|DESIGN)\.md/.test(
         name,
       ),
     ),
@@ -46,6 +50,11 @@ test("public build contains only site content with resolvable local assets and a
   );
   assert.ok(
     (await readFile(join(output, "404.html"), "utf8")).includes("noindex"),
+  );
+  assert.match(reference, /<meta name="robots" content="noindex"\s*\/>/);
+  assert.ok(
+    !(await readFile(join(output, "sitemap.xml"), "utf8")).includes("design-system"),
+    "The contributor reference stays outside the marketing sitemap",
   );
   assert.equal(
     manifest.display,

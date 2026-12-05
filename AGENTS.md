@@ -1,5 +1,11 @@
 # Horologium project notes
 
+## Marketing website
+
+- For `website/**`, follow `website/AGENTS.md` and root `DESIGN.md`. The existing
+  marketing site is the design authority; reuse its patterns when adding pages.
+- The live visual reference is `/design-system.html` when running the website.
+
 ## Settings portability (user requirement)
 
 - Keep JSON import/export working as the app evolves. Every new portable setting or saved-location field must be persisted and included in transfer files.
