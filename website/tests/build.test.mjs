@@ -41,13 +41,16 @@ test("public build contains only site content with resolvable local assets and a
       ),
     ),
   );
-  assert.ok(
-    html.includes("https://github.com/hirechester/horologium/releases"),
-  );
-  assert.ok(
-    !html.includes("releases/latest"),
-    "No published release exists yet",
-  );
+  const releaseLink = "https://github.com/hirechester/horologium/releases/latest";
+  for (const page of [html, reference]) {
+    const downloadButtons = page.matchAll(
+      /class="button button-gold"\s+href="([^"]+)"/g,
+    );
+    assert.deepEqual(Array.from(downloadButtons, ([, url]) => url), [
+      releaseLink,
+      releaseLink,
+    ]);
+  }
   assert.ok(
     (await readFile(join(output, "404.html"), "utf8")).includes("noindex"),
   );

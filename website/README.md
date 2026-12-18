@@ -94,6 +94,6 @@ After deployment, verify `/`, `/site.webmanifest`, `/apple-touch-icon.png`, and 
 
 ## Launch links
 
-The Mac buttons link to the repository’s Releases page rather than a versioned asset URL. No public releases exist at initial publication, so the buttons say **View macOS releases** and the page discloses that the signed installer is coming soon. Once a signed/notarized installer is actually published, update the button labels and availability text in `src/index.html`; the Releases URL continues to surface the latest download. Do not represent local development packages as signed public releases.
+The **Download for Mac** buttons open the latest GitHub Release, where visitors can download the signed and notarized `.pkg` for Apple silicon Macs. Attach and verify the package on each public Mac release so this link continues to lead to an installer.
 
 The iOS buttons open an accessible coming-soon dialog. When the app has a public App Store listing, replace these buttons with real listing links, remove the dialog and its event handlers, and update the FAQ and metadata. No release date or iOS features are promised by this site.

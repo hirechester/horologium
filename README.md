@@ -9,6 +9,8 @@
   <strong>macOS 26+ · Apple silicon · Works offline</strong>
 </p>
 
+<p align="center"><a href="https://github.com/hirechester/horologium/releases/latest"><strong>Download for Mac</strong></a></p>
+
 Click the menu bar to browse your calendar, see the time where your people are, and compare times across locations. Horologium stays in the menu bar, with a compact dropdown and no Dock icon.
 
 Explore the features and interactive time-travel demo at **[horologium.app](https://horologium.app)**. The marketing site lives in [`website/`](website/README.md), alongside the app’s screenshots and artwork.
@@ -104,7 +106,7 @@ You can also enable **Start Horologium at login** in General settings.
 
 ## Build and try it
 
-**A signed and notarized macOS installer package for deployment is coming soon.**
+[Download the signed and notarized installer](https://github.com/hirechester/horologium/releases/latest), open the `.pkg` in Finder, and launch Horologium from Applications.
 
 Horologium requires **macOS 26 or later on Apple silicon**. Open `Horologium.xcodeproj` in Xcode 26 or later and run the **Horologium** scheme on **My Mac**.
 

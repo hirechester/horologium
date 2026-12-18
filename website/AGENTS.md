@@ -40,8 +40,8 @@ not replace its palette, fonts, gradients, eyebrows, shapes, or layout conventio
 
 - Use supplied logo/icon exports and the real screenshots mapped by
   `scripts/build.mjs`. Do not recreate the app in decorative HTML or invented art.
-- Verify release availability before changing download labels/URLs. The current
-  source says the signed macOS installer and iOS listing are coming soon.
+- Verify release availability before changing download labels/URLs.
+  The Mac buttons open the latest GitHub Release. The iOS listing is coming soon.
 - Keep the site static, with no runtime dependencies, external fonts, analytics,
   accounts, cookies, or collection forms unless explicitly requested.
 - Everything in `src/` and `public/` is published. Keep agent instructions,
