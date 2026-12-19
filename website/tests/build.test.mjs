@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFile, readdir, access } from "node:fs/promises";
-import { join } from "node:path";
+import { extname, join } from "node:path";
 import { build, output } from "../scripts/build.mjs";
 
 test("public build contains only site content with resolvable local assets and anchors", async () => {
@@ -12,7 +12,7 @@ test("public build contains only site content with resolvable local assets and a
     await readFile(join(output, "site.webmanifest"), "utf8"),
   );
   const references = new Set();
-  for (const filename of ["index.html", "404.html", "design-system.html"]) {
+  for (const filename of ["index.html", "404.html", "design-system.html", "privacy.html"]) {
     const page = await readFile(join(output, filename), "utf8");
     for (const match of page.matchAll(/(?:src|href)="(\/[^"#]*)"/g))
       references.add(match[1]);
@@ -23,8 +23,13 @@ test("public build contains only site content with resolvable local assets and a
       assert.ok(uniqueIds.has(match[1]), `Missing anchor ${match[1]} in ${filename}`);
   }
   for (const icon of manifest.icons) references.add(icon.src);
-  for (const reference of references)
-    await access(join(output, reference === "/" ? "index.html" : reference));
+  for (const reference of references) {
+    const path = join(output, reference === "/" ? "index.html" : reference);
+    await access(path).catch((error) => {
+      if (extname(path)) throw error;
+      return access(`${path}.html`);
+    });
+  }
   const allFiles = [];
   async function walk(path, prefix = "") {
     for (const entry of await readdir(path, { withFileTypes: true })) {

@@ -46,8 +46,15 @@ const server = createServer(async (request, response) => {
     let status = 200;
     let type = types[extname(path)] || "application/octet-stream";
     try {
-      if (!(await stat(path)).isFile()) throw new Error("Not a file");
-      body = await readFile(path);
+      const file = await stat(path).catch(() => null);
+      if (file?.isFile()) {
+        body = await readFile(path);
+      } else if (!extname(path) && !pathname.endsWith("/")) {
+        body = await readFile(`${path}.html`);
+        type = types[".html"];
+      } else {
+        throw new Error("Not a file");
+      }
     } catch {
       body = await readFile(resolve(output, "404.html"));
       status = 404;
